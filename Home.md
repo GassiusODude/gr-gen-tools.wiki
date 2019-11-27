@@ -8,5 +8,3 @@ Completed
   * Table
 * Utilities
   * Recorder
-
-TODO
